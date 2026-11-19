@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="http://local.codex/usb-drive" version="1.0.0" viewmodes="maximized">
+  <tizen:application id="CodexUSB01.Main" package="CodexUSB01" required_version="3.0"/>
+  <tizen:profile name="tv-samsung"/>
+  <name>USB Drive</name>
+  <content src="index.html"/>
+  <icon src="icon.png"/>
+  <tizen:privilege name="http://tizen.org/privilege/filesystem.read"/>
+  <tizen:privilege name="http://tizen.org/privilege/filesystem.write"/>
+  <tizen:privilege name="http://tizen.org/privilege/externalstorage"/>
+  <tizen:privilege name="http://tizen.org/privilege/application.launch"/>
+  <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+  <tizen:setting encryption="disable" hwkey-event="enable" screen-orientation="landscape"/>
+</widget>
+

@@ -1,0 +1,20 @@
+[
+  {
+    "repo": "FFmpeg/FFmpeg",
+    "ref": "n5.1.3",
+    "file": "FFmpeg-FFmpeg-n5.1.3.tar.gz",
+    "sha256": "ebe10d5cc42c91ee1d4696d02f4255acb9bd35ff29eb85285a6cd6162316fa4b"
+  },
+  {
+    "repo": "ffmpegwasm/ffmpeg.wasm",
+    "ref": "f628661cad10d47274d05b2c71448bb843c4a473",
+    "file": "ffmpegwasm-ffmpeg.wasm-f628661cad10d47274d05b2c71448bb843c4a473.tar.gz",
+    "sha256": "33711915a7032be82dc76f152c7ad1b99564d83e77ad894972085e65ac37a4e3"
+  },
+  {
+    "repo": "emscripten-core/emscripten",
+    "ref": "3.1.40",
+    "file": "emscripten-core-emscripten-3.1.40.tar.gz",
+    "sha256": "eb74cea5feb8881c28e9bb5a6798e7f4e59686e60d8a1bac39e9063a451210e5"
+  }
+]

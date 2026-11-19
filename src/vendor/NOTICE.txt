@@ -1,0 +1,20 @@
+USB Drive 1.0.0 thumbnail decoder
+
+FFmpeg 5.1.3, LGPL-2.1-or-later, built with Emscripten 3.1.40 at -O3.
+This preview-only build has no nonfree components, GPL-only components,
+external codec libraries, SDL, or network protocols. The ffmpeg.wasm bindings
+come from revision f628661cad10d47274d05b2c71448bb843c4a473 (MIT).
+
+The decoder is used only to extract thumbnails. Playback uses Samsung's
+player / AVPlay. A format that plays on the TV may not have a software preview.
+
+Source and exact build: scripts/decoder/build.sh in the project, plus the
+FFmpeg and ffmpeg.wasm source archives in third_party/ffmpeg. Emscripten source
+and copyright notices are included there. See PREVIEW-BUILD.txt for the
+Chromium 69 compatibility transformation and configuration.
+
+The LGPL license is in COPYING.LGPLv2.1. Corresponding sources must accompany
+public binary releases. The application itself remains GPL-2.0-or-later.
+
+https://ffmpeg.org/legal.html
+https://github.com/ffmpegwasm/ffmpeg.wasm

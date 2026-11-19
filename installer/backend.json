@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/Apps2Samsung/Apps2Samsung/tree/v3.3.1",
+  "version": "3.3.1-usbdrive",
+  "archive": "licenses/Apps2Samsung-v3.3.1-usbdrive-source.zip",
+  "sha256": "49e20d5210165ab9d0cf33daef6ac64fa0793f127945cc7f21b733c2ad98ca54",
+  "changes": "SDK signing resources removed; existing profiles and Samsung provisioning retained"
+}

@@ -1,0 +1,1 @@
+internal static class PackageHash { internal const string Sha256 = "06ebcb0e6dafcd4f414ec42a7072753ef7152774c7dfe18138306001e8b22153"; }

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USB Drive</title>
+<link rel="stylesheet" href="style.css">
+<script src="$WEBAPIS/webapis/webapis.js"></script>
+</head>
+<body>
+<main id="browser">
+  <header><h1>USB Drive</h1><p id="folder"></p></header>
+  <p id="status" role="status">Checking USB storage…</p>
+  <div id="entries"></div>
+</main>
+<section id="viewer" hidden>
+  <object id="player" type="application/avplayer"></object>
+  <img id="photo" alt="" hidden>
+  <div id="subtitle-text" hidden></div>
+  <div id="controls">
+    <div class="media-heading">
+      <span id="media-name"></span>
+      <span id="media-status" role="status"></span>
+    </div>
+    <div id="timeline" hidden>
+      <span id="elapsed">0:00</span>
+      <input id="seek" type="range" min="0" max="1" step="1" value="0" aria-label="Playback position">
+      <span id="duration">0:00</span>
+    </div>
+    <div id="transport">
+      <button id="previous" type="button">Previous</button>
+      <button id="rewind" type="button" hidden>−10 s</button>
+      <button id="toggle" type="button" hidden>Pause</button>
+      <button id="forward" type="button" hidden>+10 s</button>
+      <button id="next" type="button">Next</button>
+      <button id="audio-track" type="button" hidden>Audio</button>
+      <button id="subtitles" type="button" hidden>Subtitles</button>
+      <button id="close" type="button">Back</button>
+    </div>
+  </div>
+</section>
+<script src="preview-cache.js"></script>
+<script src="previews.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

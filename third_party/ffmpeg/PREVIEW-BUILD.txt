@@ -1,0 +1,31 @@
+USB Drive 1.0.0 optimized preview core
+====================================
+
+The current core is a custom FFmpeg 5.1.3 build, LGPL-2.1-or-later, without
+GPL-only or nonfree components. Only native video decoders, selected container
+demuxers, file input, video scaling and JPEG output are enabled. Playback is
+independent of this library and remains the TV's player / AVPlay.
+
+Exact build recipe: ../../scripts/decoder/build.sh
+Build environment: emscripten/emsdk:3.1.40 (Linux Docker image).
+Run from the repository root:
+
+  docker run --rm -v "$PWD:/project" -w /project emscripten/emsdk:3.1.40 bash scripts/decoder/build.sh
+
+Inputs are the included FFmpeg n5.1.3 and ffmpeg.wasm source archives; their
+hashes are in sources.json. The binding/fftools revision is
+f628661cad10d47274d05b2c71448bb843c4a473. No external codec libraries are linked.
+The Emscripten 3.1.40 source archive covers the generated runtime/C library.
+
+The script uses -O3, no SIMD, a 1 MiB stack, and WASM_BIGINT=0 to generate the
+older-browser ABI directly. The emitted loader is used unchanged. Public
+MEMFS fields remain available to the app's virtual-file reader.
+
+After building, use Binaryen 132 for the Q80T / Chromium 69:
+
+  wasm-opt ffmpeg-core.wasm --llvm-memory-copy-fill-lowering --signext-lowering --llvm-nontrapping-fptoint-lowering --enable-bulk-memory --enable-sign-ext --enable-nontrapping-float-to-int -o lowered.wasm
+  wasm-opt lowered.wasm --mvp-features --strip-debug -o ffmpeg-tv.wasm
+
+Copy the generated JS and final WASM to src/vendor/ffmpeg-core.js and
+src/vendor/ffmpeg-core.wasm. No adapt-loader.cjs patch is needed for this build.
+Build configuration files and final hashes accompany this document.

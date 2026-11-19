@@ -1,0 +1,10 @@
+* text=auto
+*.wasm binary
+*.png binary
+*.wgt binary
+*.tgz binary
+*.gz binary
+*.js text eol=lf
+*.cjs text eol=lf
+*.sh text eol=lf
+*.yml text eol=lf

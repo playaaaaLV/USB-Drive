@@ -1,0 +1,6 @@
+Samsung TV public CA certificates
+Copyright 2026 Samsung Electronics Co., Ltd.
+Redistributed unmodified from Samsung/tizen-agent-skills, commit 0ca2666e054e0b1c5a31631b359a574f1c22c2c7, under Apache-2.0. The files exactly match the three CLI CA resources in Apps2Samsung v3.3.1. See Samsung-CA-Apache-2.0.txt and Samsung-CA-upstream-NOTICE.txt.
+Source: https://github.com/Samsung/tizen-agent-skills/tree/0ca2666e054e0b1c5a31631b359a574f1c22c2c7/tizen-sdk-skills/common/assets/samsung-tv-ca
+Files: vd_tizen_dev_author_ca.cer, vd_tizen_dev_public2.crt, vd_tizen_dev_partner2.crt.
+Only public CA certificates are redistributed. Tizen SDK CA private keys, SDK distributor P12 files and unrelated signing profiles are excluded from both the modified CLI and its source archive.

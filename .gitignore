@@ -1,0 +1,13 @@
+/build/
+*.p12
+*.pfx
+*.key
+profiles.xml
+.manifest.tmp
+.delta.lst
+author-signature.xml
+signature*.xml
+.DS_Store
+Thumbs.db
+/installer/bin/
+/installer/obj/
