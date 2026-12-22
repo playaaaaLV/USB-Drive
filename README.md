@@ -3,6 +3,18 @@
 An offline USB media browser for Samsung Tizen TVs, operated with the TV remote.
 Current release: **1.0.0**. Written in JavaScript, HTML and CSS.
 
+## Screenshots
+
+![Folders and media on the USB drive](docs/screenshots/browser.png)
+
+| Hold OK on a file | Built-in player |
+|---|---|
+| ![Move and Delete menu](docs/screenshots/file-menu.png) | ![Built-in video player](docs/screenshots/player.png) |
+
+![Windows installer](docs/screenshots/installer.png)
+
+The files, TV model, DUID and IP address are sample data. The app screens were captured in a desktop browser.
+
 ## Features
 
 - Opens the first connected USB drive and reports when none is available.
