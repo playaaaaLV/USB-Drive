@@ -9,8 +9,6 @@ Current release: **1.0.0**. Written in JavaScript, HTML and CSS.
 
 ![Hold OK on a file: Move and Delete menu](docs/screenshots/file-menu.png)
 
-The files are sample data. The screens were captured in a desktop browser.
-
 ## Features
 
 - Opens the first connected USB drive and reports when none is available.
