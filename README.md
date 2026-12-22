@@ -7,13 +7,9 @@ Current release: **1.0.0**. Written in JavaScript, HTML and CSS.
 
 ![Folders and media on the USB drive](docs/screenshots/browser.png)
 
-| Hold OK on a file | Built-in player |
-|---|---|
-| ![Move and Delete menu](docs/screenshots/file-menu.png) | ![Built-in video player](docs/screenshots/player.png) |
+![Hold OK on a file: Move and Delete menu](docs/screenshots/file-menu.png)
 
-![Windows installer](docs/screenshots/installer.png)
-
-The files, TV model, DUID and IP address are sample data. The app screens were captured in a desktop browser.
+The files are sample data. The screens were captured in a desktop browser.
 
 ## Features
 
